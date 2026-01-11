@@ -1,0 +1,14 @@
+{
+  "targets": {
+    "danotes-65897": {
+      "hosting": {
+        "danotes": [
+          "danotes-65897"
+        ]
+      }
+    }
+  },
+  "projects": {
+    "default": "danotes-65897"
+  }
+}
